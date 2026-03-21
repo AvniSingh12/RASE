@@ -1,0 +1,1 @@
+DELETE FROM chunks; DELETE FROM documents;

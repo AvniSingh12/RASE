@@ -1,0 +1,7 @@
+project_id = "mdtxujnijwncoehmmboq"
+
+[functions.ingest]
+verify_jwt = false
+
+[functions.query]
+verify_jwt = false

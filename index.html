@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/png" href="/favicon.png?v=2" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- TODO: Set the document title to the name of your application -->
+    <title>RASE — Retrieval-Augmented Search Engine</title>
+    <meta name="description" content="RASE: AI-powered document search engine using Retrieval-Augmented Generation for accurate, context-aware answers from your documents." />
+    <meta name="author" content="RASE" />
+
+    <meta property="og:title" content="RASE — Retrieval-Augmented Search Engine" />
+    <meta property="og:description" content="AI-powered document search engine using RAG for accurate, context-aware answers." />
+    <meta property="og:type" content="website" />
+    
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+   
+  </head>
+
+  <script>
+  // Remove Lovable widget forcefully
+  setInterval(() => {
+    document.querySelectorAll('iframe, div').forEach(el => {
+      if (el.innerHTML.includes('lovable') || el.id?.includes('lovable') || el.className?.toString().includes('lovable')) {
+        el.remove();
+      }
+    });
+  }, 1000);
+</script>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
