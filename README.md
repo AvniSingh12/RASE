@@ -1,85 +1,49 @@
-# RASE - Retrieval-Augmented Search Engine
+# RASE(Retrieval-Augmented Search Engine) - Document Search & Question Answering
 
-An AI-based search engine for documents, which uses Retrieval-Augmented Generation (RAG) for precise and context-based answers from the provided data.
+RASE is a document-search and question-answering application that allows users to upload documents and ask questions about their content.
 
----
+## Overview
+
+The application combines a React-based interface, Supabase backend services, and an LLM-powered response-generation workflow.
 
 ## Features
 
-- Semantic search
-- AI-based answers
-- Querying on documents
-- Responsive UI
-- Clean and intuitive UI
+- Document upload interface
+- Document ingestion through Supabase Edge Functions
+- Text extraction and chunking
+- Keyword and phrase-based retrieval
+- Relevance scoring and result ranking
+- LLM-generated answers based on retrieved context
+- Source references with document names and page numbers
+- Configurable chunk size, overlap, and retrieval count
 
----
+## Architecture
+
+1. Users upload documents through the React interface.
+2. The ingestion Edge Function processes documents and extracts text.
+3. Text is divided into chunks.
+4. Document metadata and chunks are stored using Supabase.
+5. The query Edge Function retrieves relevant chunks using keyword and phrase matching.
+6. Retrieved context is passed to an LLM.
+7. The application returns an answer with source references.
 
 ## Tech Stack
 
-- **Frontend:** React, TypeScript
-- **Build Tool:** Vite
-- **Styling:** Tailwind, shadcn-ui
-- **AI/ML:** RAG-based architecture
-
----
-
-## Project Structure
-
-- **src/**: Main application code
-- **components/**: UI components
-- **assets/**: Static files
-- **public/**: Public files
-
----
-
-## Setup Instructions
-
-1. Clone the repository:
-
-   ```bash
-   git clone <your-repo-url>
-   ```
-
-2. Navigate into the project directory:
-
-   ```bash
-   cd rase-ai
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   npm install
-   ```
-
-4. Run the development server:
-
-   ```bash
-   npm run dev
-   ```
-
----
-
-## Usage
-
-- Open the app in a browser
-- Upload or connect data source
-- Query and get AI-based answers
-
----
+- Frontend: React, TypeScript, Vite, Tailwind CSS
+- Backend services: Supabase Edge Functions
+- Database and Storage: Supabase
+- AI integration: LLM API through Lovable AI Gateway
+- Testing: Vitest
 
 ## Future Improvements
 
-- Backend for document storage
-- Authentication system
-- Improvements for deployment and scalability
+- Embedding-based vector retrieval
+- Vector database integration
+- Semantic reranking
+- Retrieval-quality evaluation
+- Authentication and access-control improvements
+- Better error handling and production monitoring
 
----
+## Repository
 
-## Author
-
-Avni Singh
-
----
-
-## License
+[GitHub Repository](https://github.com/AvniSingh12/RASE)
